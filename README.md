@@ -1,4 +1,31 @@
-[![English Learning App · Flutter · REST API · NLP](https://raw.githubusercontent.com/trananhhai2006/trananhhai2006/main/portfolio/English_App_Backend.svg)](https://github.com/trananhhai2006)
+[![TAH · English Learning App · Mobile learning](https://raw.githubusercontent.com/trananhhai2006/trananhhai2006/main/assets/banners/English_App_Backend-v3.svg)](https://github.com/trananhhai2006)
+
+## English Learning App · Application prototype
+
+Practice vocabulary and pronunciation on mobile. **Six interface captures in the project guide.**
+
+### Problem and objective
+
+Let learners look up unfamiliar words during practice and return to them for review.
+
+| Project overview | Implementation |
+| --- | --- |
+| Dataset and inputs | Learner profiles, saved vocabulary and quiz content. No benchmark corpus is specified. |
+| Method and architecture | Flutter practice screens → Flask REST routes → storage and AI dictionary services. |
+| Technology stack | Flutter · Flask · SQLAlchemy |
+| Repository structure | [Be](Be) · [english1/lib](english1/lib) |
+
+### Installation and usage
+
+Install `Be/requirements.txt` with pip and configure the backend. With the service available, run `flutter pub get` then `flutter run` inside `english1/`.
+
+### Experimental results, limitations and next steps
+
+The screenshots document interface behavior. Retention gains have not been measured. Compare delayed recall across practice sessions.
+
+**Author and project context** · [Tran Anh Hai](https://github.com/trananhhai2006) · Mobile learning. See the original Vietnamese documentation below for scope and credits.
+
+---
 
 # 🎓 English Learning App — Hệ Sinh Thái Học Tiếng Anh Thông Minh
 
